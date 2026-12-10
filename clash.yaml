@@ -1,5 +1,5 @@
 # Nebula / GorkiVPN Clash Meta & Mihomo Configuration
-# Generated: 2026-12-09 19:43:25 UTC
+# Generated: 2026-12-10 12:08:55 UTC
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -19,21 +19,40 @@ dns:
 proxies:
   - name: "🇺🇸 США #1 [Reality]"
     type: vless
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    server: "148.135.86.162"
+    port: 10000
+    uuid: "327b1113-049e-4256-8d72-8815643dbb65"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
+    servername: "addons.mozilla.org"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-      short-id: ""
+      public-key: "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU"
+      short-id: "a1b2c3d4"
     udp: true
 
   - name: "🇺🇸 США #2 [Reality]"
     type: vless
+    server: "172.235.50.209"
+    port: 443
+    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
+    tls: true
+    skip-cert-verify: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
+      short-id: "0c2ca327"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+    udp: true
+
+  - name: "🇺🇸 США #3 [Reality]"
+    type: vless
     server: "47.253.226.114"
     port: 443
     uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
@@ -44,52 +63,37 @@ proxies:
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-      short-id: ""
-    udp: true
-
-  - name: "🇺🇸 США #3 [Reality]"
-    type: vless
-    server: "159.89.87.21"
-    port: 28190
-    uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "aws.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
       short-id: ""
     udp: true
 
   - name: "🇺🇸 США #4 [Reality]"
     type: vless
-    server: "159.89.87.21"
-    port: 28190
-    uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e"
+    server: "195.211.98.43"
+    port: 443
+    uuid: "1b4b11d5-4c2d-4533-9a55-636757cdee94"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "aws.amazon.com"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
-      short-id: ""
+      public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
+      short-id: "9c56fddf237e8eaf"
     udp: true
 
   - name: "🇺🇸 США #5 [Reality]"
     type: vless
-    server: "45.144.112.55"
+    server: "185.95.231.156"
     port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "firefox"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
+      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
+      short-id: "a3a578ab"
     udp: true
 
   - name: "🇺🇸 США #6 [None]"
@@ -107,52 +111,27 @@ proxies:
         Host: "uspanel.unixzone.us"
     udp: true
 
-  - name: "🇺🇸 США #7 [Reality]"
+  - name: "🇯🇵 Япония #7 [None]"
     type: vless
-    server: "45.144.112.55"
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    tls: true
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
+    tls: false
     skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
-      short-id: "c39cc7310a"
+    servername: "168.110.21.56"
     udp: true
 
-  - name: "🇺🇸 США #8 [Reality]"
+  - name: "🇩🇪 Германия #8 [None]"
     type: vless
-    server: "185.95.231.156"
+    server: "194.238.79.149"
     port: 443
-    uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea"
-    tls: true
+    uuid: "bb48557d-6406-4b2a-b371-86876221eee6"
+    tls: false
     skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
-      short-id: "a3a578ab"
+    servername: "194.238.79.149"
     udp: true
 
   - name: "🇺🇸 США #9 [Reality]"
-    type: vless
-    server: "148.135.86.162"
-    port: 10000
-    uuid: "327b1113-049e-4256-8d72-8815643dbb65"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "addons.mozilla.org"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU"
-      short-id: "a1b2c3d4"
-    udp: true
-
-  - name: "🇺🇸 США #10 [Reality]"
     type: vless
     server: "38.145.220.193"
     port: 443
@@ -167,60 +146,37 @@ proxies:
       short-id: "446efed1ff571486"
     udp: true
 
-  - name: "🇺🇸 США #11 [Reality]"
+  - name: "🇳🇱 Нидерланды #10 [Reality]"
     type: vless
-    server: "216.167.119.75"
-    port: 40410
-    uuid: "0ef50eb6-5115-4809-8092-ae42e254aa83"
+    server: "89.106.86.69"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "explore.amd.com"
+    servername: "amws.nl.msemse.ru"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw"
-      short-id: "d24288ca"
+      public-key: "5UOYrwJxox0YllW7XaoZf6SCHXrf-FgSHXLlddzX5wY"
+      short-id: "ddd8ad4af8e61f9b"
     udp: true
 
-  - name: "🇺🇸 США #12 [Reality]"
+  - name: "🇩🇪 Германия #11 [Reality]"
     type: vless
-    server: "172.235.50.209"
+    server: "185.126.67.23"
     port: 443
-    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
     tls: true
     skip-cert-verify: true
-    servername: "itunes.apple.com"
+    flow: "xtls-rprx-vision"
+    servername: "de.ultrafastcloud.msemse.ru"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
-      short-id: "0c2ca327"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
+      public-key: "7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io"
+      short-id: "4e9596da6fca2aa2"
     udp: true
 
-  - name: "🇺🇸 США #13 [Reality]"
-    type: vless
-    server: "172.235.50.209"
-    port: 443
-    uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
-    tls: true
-    skip-cert-verify: true
-    servername: "itunes.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
-      short-id: "0c2ca327"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "itunes.apple.com"
-    udp: true
-
-  - name: "🇮🇹 Италия #14 [Reality]"
+  - name: "🇮🇹 Италия #12 [Reality]"
     type: vless
     server: "57.131.38.163"
     port: 2053
@@ -234,34 +190,64 @@ proxies:
       short-id: "26add55edd7d1e11"
     udp: true
 
-  - name: "🇳🇱 Нидерланды #15 [Reality]"
+  - name: "🇳🇱 Нидерланды #13 [Reality]"
     type: vless
-    server: "178.254.168.56"
+    server: "2.27.12.161"
     port: 443
-    uuid: "23330bd9-62f9-0001-b0a2-41c7951bb51b"
+    uuid: "1b62ebfb-0329-42c5-b26c-358c9efa8a14"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "brointelengence.com"
+    servername: "www.bing.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
-      short-id: "1c3e8241a8743df9"
+      public-key: "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA"
+      short-id: "be7988e8"
+    udp: true
+
+  - name: "🇩🇪 Германия #14 [Reality]"
+    type: vless
+    server: "185.126.67.23"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "de.ultrafastcloud.msemse.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io"
+      short-id: "4e9596da6fca2aa2"
+    udp: true
+
+  - name: "🇳🇱 Нидерланды #15 [Reality]"
+    type: vless
+    server: "86.54.28.75"
+    port: 443
+    uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU"
+      short-id: "1d86d17709852910"
     udp: true
 
   - name: "🇳🇱 Нидерланды #16 [Reality]"
     type: vless
-    server: "147.45.61.144"
+    server: "5.39.223.19"
     port: 443
-    uuid: "04812b68-47ad-48ee-b96d-ab9127679634"
+    uuid: "390117f1-8962-4d27-a904-a6cbfbb4b81d"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "s2.frenchymyrsep.click"
+    servername: "dl.google.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs"
-      short-id: "b725584749527b07"
+      public-key: "BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0"
+      short-id: "2f"
     udp: true
 
   - name: "🇳🇱 Нидерланды #17 [Reality]"
@@ -294,22 +280,73 @@ proxies:
       short-id: "1d86d17709852910"
     udp: true
 
-  - name: "🇳🇱 Нидерланды #19 [Reality]"
+  - name: "🇸🇬 Сингапур #19 [Reality]"
     type: vless
-    server: "86.54.28.75"
-    port: 443
-    uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a"
+    server: "149.88.106.72"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    udp: true
+
+  - name: "🇸🇬 Сингапур #20 [Reality]"
+    type: vless
+    server: "149.88.106.72"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    udp: true
+
+  - name: "🇫🇮 Финляндия #21 [TLS]"
+    type: vless
+    server: "46.62.152.237"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    skip-cert-verify: true
+    servername: "hy.cksurge.ir"
+    udp: true
+
+  - name: "🇰🇿 Казахстан #22 [TLS]"
+    type: vless
+    server: "196.198.111.212"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "6b128932-v4.cervantes.org.uk"
+    udp: true
+
+  - name: "🇭🇰 Гонконг #23 [Reality]"
+    type: vless
+    server: "156.226.168.221"
+    port: 35193
+    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
     servername: "www.apple.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU"
-      short-id: "1d86d17709852910"
+      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
+      short-id: "e8daed2d"
     udp: true
 
-  - name: "🇳🇱 Нидерланды #20 [Reality]"
+  - name: "🇳🇱 Нидерланды #24 [Reality]"
     type: vless
     server: "178.254.168.56"
     port: 443
@@ -324,104 +361,67 @@ proxies:
       short-id: "1c3e8241a8743df9"
     udp: true
 
-  - name: "🇷🇺 Россия #21 [TLS]"
+  - name: "🇳🇱 Нидерланды #25 [Reality]"
     type: vless
-    server: "196.240.125.26"
-    port: 8443
-    uuid: "842932c4-0abc-49b0-8110-9a0f5340f6dd"
+    server: "178.254.168.56"
+    port: 443
+    uuid: "23330bd9-62f9-0001-b0a2-41c7951bb51b"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "api-v1-6b186784.sirius.com.de"
+    servername: "brointelengence.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
     udp: true
 
-  - name: "🇮🇹 Италия #22 [Reality]"
+  - name: "🇺🇸 США #26 [Reality]"
     type: vless
-    server: "82.118.16.189"
+    server: "47.253.226.114"
     port: 443
-    uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788"
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4"
-      short-id: "1e9a49dd374c1191"
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+      short-id: ""
     udp: true
 
-  - name: "🇷🇺 Россия #23 [TLS]"
+  - name: "🇳🇴 Норвегия #27 [Reality]"
     type: vless
-    server: "nl.alpheratzz.org"
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "api-v2-6b128932.vmagnum.win"
-    udp: true
-
-  - name: "🇩🇪 Германия #24 [Reality]"
-    type: vless
-    server: "de-fra-2.opentun.net"
+    server: "91.217.206.61"
     port: 443
-    uuid: "1b62ebfb-0329-42c5-b26c-358c9efa8a14"
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "www.bing.com"
+    servername: "no2.starmy.store"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA"
-      short-id: "be7988e8"
+      public-key: "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM"
+      short-id: "e956f10dc81ca4e0"
     udp: true
 
-  - name: "🇧🇬 Болгария #25 [Reality]"
+  - name: "🇷🇺 Россия #28 [Reality]"
     type: vless
-    server: "195.123.226.21"
+    server: "9a7c6ct.msk5.hopnode.icu"
     port: 443
-    uuid: "6589c320-db68-43cd-a273-b46299bab355"
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "gateway.icloud.com"
+    servername: "9a7c6ct.msk5.hopnode.icu"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
-      short-id: "77bb0d07bddbc832"
+      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
+      short-id: "2c88f347d4db6b6c"
     udp: true
 
-  - name: "🇳🇱 Нидерланды #26 [Reality]"
-    type: vless
-    server: "147.45.61.144"
-    port: 443
-    uuid: "04812b68-47ad-48ee-b96d-ab9127679634"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "s2.frenchymyrsep.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs"
-      short-id: "b725584749527b07"
-    udp: true
-
-  - name: "🇯🇵 Япония #27 [Reality]"
-    type: vless
-    server: "23.175.24.80"
-    port: 443
-    uuid: "1666cdd5-b83f-4dfd-bc46-3af4325e5d87"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE"
-      short-id: "9c29d5bf24cadfba"
-    udp: true
-
-  - name: "🇺🇸 США #28 [Reality]"
+  - name: "🇺🇸 США #29 [Reality]"
     type: vless
     server: "179.254.94.184"
     port: 443
@@ -436,7 +436,107 @@ proxies:
       short-id: "e6052385636f0700"
     udp: true
 
-  - name: "🇯🇵 Япония #29 [Reality]"
+  - name: "🇳🇱 Нидерланды #30 [Reality]"
+    type: vless
+    server: "swi-mws.msemse.ru"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "swi-mws.msemse.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw"
+      short-id: "eb13cdb2a5bce514"
+    udp: true
+
+  - name: "🇦🇺 Австралия #31 [Reality]"
+    type: vless
+    server: "196.242.10.27"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+    udp: true
+
+  - name: "🇦🇺 Австралия #32 [Reality]"
+    type: vless
+    server: "196.242.10.27"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+    udp: true
+
+  - name: "🇳🇱 Нидерланды #33 [Reality]"
+    type: vless
+    server: "79.182.70.192"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    tls: true
+    skip-cert-verify: true
+    servername: "15d7fft.nl11.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4"
+      short-id: "c71118d9399fb8c2"
+    udp: true
+
+  - name: "🇫🇮 Финляндия #34 [Reality]"
+    type: vless
+    server: "fi-outgress.cdn.msemse.ru"
+    port: 443
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "fi-outgress.cdn.msemse.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
+      short-id: "56cf3d9448b626bf"
+    udp: true
+
+  - name: "🇺🇸 США #35 [Reality]"
+    type: vless
+    server: "8d3887t.nl25.h1clayd.shop"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+    udp: true
+
+  - name: "🇺🇸 США #36 [Reality]"
+    type: vless
+    server: "8d3887t.nl25.h1clayd.shop"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+    udp: true
+
+  - name: "🇯🇵 Япония #37 [Reality]"
     type: vless
     server: "23.175.24.80"
     port: 443
@@ -451,22 +551,37 @@ proxies:
       short-id: "9c29d5bf24cadfba"
     udp: true
 
-  - name: "🇳🇱 Нидерланды #30 [Reality]"
+  - name: "🇯🇵 Япония #38 [Reality]"
     type: vless
-    server: "2.27.12.161"
+    server: "23.175.24.80"
     port: 443
-    uuid: "1b62ebfb-0329-42c5-b26c-358c9efa8a14"
+    uuid: "1666cdd5-b83f-4dfd-bc46-3af4325e5d87"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "www.bing.com"
+    servername: "www.apple.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA"
-      short-id: "be7988e8"
+      public-key: "Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE"
+      short-id: "9c29d5bf24cadfba"
     udp: true
 
-  - name: "🇩🇪 Германия #31 [Reality]"
+  - name: "🇳🇱 Нидерланды #39 [Reality]"
+    type: vless
+    server: "130.12.242.106"
+    port: 443
+    uuid: "bc058e69-0444-4c7b-98da-bd67f0b143da"
+    tls: true
+    skip-cert-verify: true
+    flow: "xtls-rprx-vision"
+    servername: "deepl.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8"
+      short-id: "15affa0af66dfc79"
+    udp: true
+
+  - name: "🇩🇪 Германия #40 [Reality]"
     type: vless
     server: "de-fra-2.opentun.net"
     port: 443
@@ -481,421 +596,7 @@ proxies:
       short-id: "be7988e8"
     udp: true
 
-  - name: "🇷🇺 Россия #32 [Reality]"
-    type: vless
-    server: "9a7c6ct.msk5.hopnode.icu"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "9a7c6ct.msk5.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
-      short-id: "2c88f347d4db6b6c"
-    udp: true
-
-  - name: "🇫🇮 Финляндия #33 [TLS]"
-    type: vless
-    server: "46.62.152.237"
-    port: 8009
-    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    tls: true
-    skip-cert-verify: true
-    servername: "hy.cksurge.ir"
-    udp: true
-
-  - name: "🇩🇪 Германия #34 [Reality]"
-    type: vless
-    server: "153.56.228.241"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    tls: true
-    skip-cert-verify: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
-      short-id: "5d790b096b251cd7"
-    udp: true
-
-  - name: "🇷🇺 Россия #35 [Reality]"
-    type: vless
-    server: "9a7c6ct.msk5.hopnode.icu"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "9a7c6ct.msk5.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
-      short-id: "2c88f347d4db6b6c"
-    udp: true
-
-  - name: "🇸🇪 Швеция #36 [Reality]"
-    type: vless
-    server: "196.196.148.227"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    tls: true
-    skip-cert-verify: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
-      short-id: "5d790b096b251cd7"
-    udp: true
-
-  - name: "🇸🇬 Сингапур #37 [Reality]"
-    type: vless
-    server: "149.88.106.72"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    udp: true
-
-  - name: "🇸🇬 Сингапур #38 [Reality]"
-    type: vless
-    server: "149.88.106.72"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    udp: true
-
-  - name: "🇺🇸 США #39 [Reality]"
-    type: vless
-    server: "55661dt.nl9.hopnode.icu"
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    tls: true
-    skip-cert-verify: true
-    servername: "55661dt.nl9.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #40 [Reality]"
-    type: vless
-    server: "5.39.223.19"
-    port: 443
-    uuid: "390117f1-8962-4d27-a904-a6cbfbb4b81d"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0"
-      short-id: "2f"
-    udp: true
-
-  - name: "🇫🇮 Финляндия #41 [Reality]"
-    type: vless
-    server: "164.5.225.125"
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    tls: true
-    skip-cert-verify: true
-    servername: "55661dt.nl9.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #42 [Reality]"
-    type: vless
-    server: "195.206.235.74"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    tls: true
-    skip-cert-verify: true
-    servername: "f0d7aft.nl13.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI"
-      short-id: "8956c57cb4c4f8d2"
-    udp: true
-
-  - name: "🇰🇿 Казахстан #43 [TLS]"
-    type: vless
-    server: "196.198.111.212"
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "6b128932-v4.cervantes.org.uk"
-    udp: true
-
-  - name: "🇺🇸 США #44 [Reality]"
-    type: vless
-    server: "8d3887t.nl25.h1clayd.shop"
-    port: 443
-    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
-    tls: true
-    skip-cert-verify: true
-    servername: "8d3887t.nl25.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
-      short-id: "3c32e1d148f1b29c"
-    udp: true
-
-  - name: "🇺🇸 США #45 [Reality]"
-    type: vless
-    server: "8d3887t.nl25.h1clayd.shop"
-    port: 443
-    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
-    tls: true
-    skip-cert-verify: true
-    servername: "8d3887t.nl25.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
-      short-id: "3c32e1d148f1b29c"
-    udp: true
-
-  - name: "🇯🇵 Япония #46 [Reality]"
-    type: vless
-    server: "160.21.74.16"
-    port: 2087
-    uuid: "3ea00657-d287-4e4b-ba44-b109345c09ea"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "gateway.icloud.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3BWvKdhOGM2tYjRGTbKEU4TtQrvig_Ur6Z_wPCEjyCk"
-      short-id: "147372bc4990246a"
-    udp: true
-
-  - name: "🇯🇵 Япония #47 [Reality]"
-    type: vless
-    server: "160.21.74.16"
-    port: 2087
-    uuid: "3ea00657-d287-4e4b-ba44-b109345c09ea"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "gateway.icloud.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3BWvKdhOGM2tYjRGTbKEU4TtQrvig_Ur6Z_wPCEjyCk"
-      short-id: "147372bc4990246a"
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #48 [Reality]"
-    type: vless
-    server: "195.206.235.72"
-    port: 443
-    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
-    tls: true
-    skip-cert-verify: true
-    servername: "71b840t.de7.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
-      short-id: "e572b6579ea525d4"
-    udp: true
-
-  - name: "🇭🇰 Гонконг #49 [Reality]"
-    type: vless
-    server: "156.226.168.221"
-    port: 35193
-    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
-      short-id: "e8daed2d"
-    udp: true
-
-  - name: "🇭🇰 Гонконг #50 [Reality]"
-    type: vless
-    server: "156.226.168.221"
-    port: 35193
-    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
-      short-id: "e8daed2d"
-    udp: true
-
-  - name: "🇩🇪 Германия #51 [Reality]"
-    type: vless
-    server: "82.139.242.104"
-    port: 35738
-    uuid: "399c9cc0-6b40-4e09-a1c6-be1aaecedbfe"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo"
-      short-id: ""
-    udp: true
-
-  - name: "🇩🇪 Германия #52 [Reality]"
-    type: vless
-    server: "151.241.173.174"
-    port: 443
-    uuid: "188d6799-e350-489d-929a-9a598fdf187f"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU"
-      short-id: "e868a1491c7bbafe"
-    udp: true
-
-  - name: "🇪🇪 Эстония #53 [Reality]"
-    type: vless
-    server: "193.3.189.14"
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    tls: true
-    skip-cert-verify: true
-    servername: "ea3933t.fi1.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
-    udp: true
-
-  - name: "🇫🇮 Финляндия #54 [Reality]"
-    type: vless
-    server: "77.83.247.149"
-    port: 443
-    uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
-      short-id: "1b430b2d"
-    udp: true
-
-  - name: "🇩🇪 Германия #55 [Reality]"
-    type: vless
-    server: "82.139.242.104"
-    port: 35738
-    uuid: "399c9cc0-6b40-4e09-a1c6-be1aaecedbfe"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo"
-      short-id: ""
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #56 [Reality]"
-    type: vless
-    server: "2.27.12.161"
-    port: 443
-    uuid: "1b62ebfb-0329-42c5-b26c-358c9efa8a14"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "www.bing.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA"
-      short-id: "be7988e8"
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #57 [Reality]"
-    type: vless
-    server: "79.182.70.192"
-    port: 443
-    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
-    tls: true
-    skip-cert-verify: true
-    servername: "15d7fft.nl11.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4"
-      short-id: "c71118d9399fb8c2"
-    udp: true
-
-  - name: "🇩🇪 Германия #58 [Reality]"
-    type: vless
-    server: "177.3.216.57"
-    port: 443
-    uuid: "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd"
-    tls: true
-    skip-cert-verify: true
-    flow: "xtls-rprx-vision"
-    servername: "tradingview.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38"
-      short-id: "8f3c6e2a1b5d4f09"
-    udp: true
-
-  - name: "🇳🇱 Нидерланды #59 [Reality]"
-    type: vless
-    server: "195.206.235.72"
-    port: 443
-    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
-    tls: true
-    skip-cert-verify: true
-    servername: "71b840t.de7.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
-      short-id: "e572b6579ea525d4"
-    udp: true
-
-  - name: "🇸🇪 Швеция #60 [Reality]"
-    type: vless
-    server: "196.196.148.227"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    tls: true
-    skip-cert-verify: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
-      short-id: "5d790b096b251cd7"
-    udp: true
-
-  - name: "🇩🇪 Германия #61 [Reality]"
+  - name: "🇩🇪 Германия #41 [Reality]"
     type: vless
     server: "153.52.85.198"
     port: 443
@@ -909,19 +610,19 @@ proxies:
       short-id: "c71118d9399fb8c2"
     udp: true
 
-  - name: "🇵🇱 Польша #62 [Reality]"
+  - name: "🇧🇬 Болгария #42 [Reality]"
     type: vless
-    server: "82.118.22.161"
+    server: "170.168.43.28"
     port: 443
-    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
     tls: true
     skip-cert-verify: true
     flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
+    servername: "betmenvpn.store"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
-      short-id: "fa3ea655619a3e78"
+      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
+      short-id: "c8ac2d3510a3907b"
     udp: true
 
 proxy-groups:
@@ -937,62 +638,42 @@ proxy-groups:
       - "🇺🇸 США #4 [Reality]"
       - "🇺🇸 США #5 [Reality]"
       - "🇺🇸 США #6 [None]"
-      - "🇺🇸 США #7 [Reality]"
-      - "🇺🇸 США #8 [Reality]"
+      - "🇯🇵 Япония #7 [None]"
+      - "🇩🇪 Германия #8 [None]"
       - "🇺🇸 США #9 [Reality]"
-      - "🇺🇸 США #10 [Reality]"
-      - "🇺🇸 США #11 [Reality]"
-      - "🇺🇸 США #12 [Reality]"
-      - "🇺🇸 США #13 [Reality]"
-      - "🇮🇹 Италия #14 [Reality]"
+      - "🇳🇱 Нидерланды #10 [Reality]"
+      - "🇩🇪 Германия #11 [Reality]"
+      - "🇮🇹 Италия #12 [Reality]"
+      - "🇳🇱 Нидерланды #13 [Reality]"
+      - "🇩🇪 Германия #14 [Reality]"
       - "🇳🇱 Нидерланды #15 [Reality]"
       - "🇳🇱 Нидерланды #16 [Reality]"
       - "🇳🇱 Нидерланды #17 [Reality]"
       - "🇳🇱 Нидерланды #18 [Reality]"
-      - "🇳🇱 Нидерланды #19 [Reality]"
-      - "🇳🇱 Нидерланды #20 [Reality]"
-      - "🇷🇺 Россия #21 [TLS]"
-      - "🇮🇹 Италия #22 [Reality]"
-      - "🇷🇺 Россия #23 [TLS]"
-      - "🇩🇪 Германия #24 [Reality]"
-      - "🇧🇬 Болгария #25 [Reality]"
-      - "🇳🇱 Нидерланды #26 [Reality]"
-      - "🇯🇵 Япония #27 [Reality]"
-      - "🇺🇸 США #28 [Reality]"
-      - "🇯🇵 Япония #29 [Reality]"
+      - "🇸🇬 Сингапур #19 [Reality]"
+      - "🇸🇬 Сингапур #20 [Reality]"
+      - "🇫🇮 Финляндия #21 [TLS]"
+      - "🇰🇿 Казахстан #22 [TLS]"
+      - "🇭🇰 Гонконг #23 [Reality]"
+      - "🇳🇱 Нидерланды #24 [Reality]"
+      - "🇳🇱 Нидерланды #25 [Reality]"
+      - "🇺🇸 США #26 [Reality]"
+      - "🇳🇴 Норвегия #27 [Reality]"
+      - "🇷🇺 Россия #28 [Reality]"
+      - "🇺🇸 США #29 [Reality]"
       - "🇳🇱 Нидерланды #30 [Reality]"
-      - "🇩🇪 Германия #31 [Reality]"
-      - "🇷🇺 Россия #32 [Reality]"
-      - "🇫🇮 Финляндия #33 [TLS]"
-      - "🇩🇪 Германия #34 [Reality]"
-      - "🇷🇺 Россия #35 [Reality]"
-      - "🇸🇪 Швеция #36 [Reality]"
-      - "🇸🇬 Сингапур #37 [Reality]"
-      - "🇸🇬 Сингапур #38 [Reality]"
-      - "🇺🇸 США #39 [Reality]"
-      - "🇳🇱 Нидерланды #40 [Reality]"
-      - "🇫🇮 Финляндия #41 [Reality]"
-      - "🇳🇱 Нидерланды #42 [Reality]"
-      - "🇰🇿 Казахстан #43 [TLS]"
-      - "🇺🇸 США #44 [Reality]"
-      - "🇺🇸 США #45 [Reality]"
-      - "🇯🇵 Япония #46 [Reality]"
-      - "🇯🇵 Япония #47 [Reality]"
-      - "🇳🇱 Нидерланды #48 [Reality]"
-      - "🇭🇰 Гонконг #49 [Reality]"
-      - "🇭🇰 Гонконг #50 [Reality]"
-      - "🇩🇪 Германия #51 [Reality]"
-      - "🇩🇪 Германия #52 [Reality]"
-      - "🇪🇪 Эстония #53 [Reality]"
-      - "🇫🇮 Финляндия #54 [Reality]"
-      - "🇩🇪 Германия #55 [Reality]"
-      - "🇳🇱 Нидерланды #56 [Reality]"
-      - "🇳🇱 Нидерланды #57 [Reality]"
-      - "🇩🇪 Германия #58 [Reality]"
-      - "🇳🇱 Нидерланды #59 [Reality]"
-      - "🇸🇪 Швеция #60 [Reality]"
-      - "🇩🇪 Германия #61 [Reality]"
-      - "🇵🇱 Польша #62 [Reality]"
+      - "🇦🇺 Австралия #31 [Reality]"
+      - "🇦🇺 Австралия #32 [Reality]"
+      - "🇳🇱 Нидерланды #33 [Reality]"
+      - "🇫🇮 Финляндия #34 [Reality]"
+      - "🇺🇸 США #35 [Reality]"
+      - "🇺🇸 США #36 [Reality]"
+      - "🇯🇵 Япония #37 [Reality]"
+      - "🇯🇵 Япония #38 [Reality]"
+      - "🇳🇱 Нидерланды #39 [Reality]"
+      - "🇩🇪 Германия #40 [Reality]"
+      - "🇩🇪 Германия #41 [Reality]"
+      - "🇧🇬 Болгария #42 [Reality]"
 
   - name: "🚀 Select Proxy"
     type: select
@@ -1004,62 +685,42 @@ proxy-groups:
       - "🇺🇸 США #4 [Reality]"
       - "🇺🇸 США #5 [Reality]"
       - "🇺🇸 США #6 [None]"
-      - "🇺🇸 США #7 [Reality]"
-      - "🇺🇸 США #8 [Reality]"
+      - "🇯🇵 Япония #7 [None]"
+      - "🇩🇪 Германия #8 [None]"
       - "🇺🇸 США #9 [Reality]"
-      - "🇺🇸 США #10 [Reality]"
-      - "🇺🇸 США #11 [Reality]"
-      - "🇺🇸 США #12 [Reality]"
-      - "🇺🇸 США #13 [Reality]"
-      - "🇮🇹 Италия #14 [Reality]"
+      - "🇳🇱 Нидерланды #10 [Reality]"
+      - "🇩🇪 Германия #11 [Reality]"
+      - "🇮🇹 Италия #12 [Reality]"
+      - "🇳🇱 Нидерланды #13 [Reality]"
+      - "🇩🇪 Германия #14 [Reality]"
       - "🇳🇱 Нидерланды #15 [Reality]"
       - "🇳🇱 Нидерланды #16 [Reality]"
       - "🇳🇱 Нидерланды #17 [Reality]"
       - "🇳🇱 Нидерланды #18 [Reality]"
-      - "🇳🇱 Нидерланды #19 [Reality]"
-      - "🇳🇱 Нидерланды #20 [Reality]"
-      - "🇷🇺 Россия #21 [TLS]"
-      - "🇮🇹 Италия #22 [Reality]"
-      - "🇷🇺 Россия #23 [TLS]"
-      - "🇩🇪 Германия #24 [Reality]"
-      - "🇧🇬 Болгария #25 [Reality]"
-      - "🇳🇱 Нидерланды #26 [Reality]"
-      - "🇯🇵 Япония #27 [Reality]"
-      - "🇺🇸 США #28 [Reality]"
-      - "🇯🇵 Япония #29 [Reality]"
+      - "🇸🇬 Сингапур #19 [Reality]"
+      - "🇸🇬 Сингапур #20 [Reality]"
+      - "🇫🇮 Финляндия #21 [TLS]"
+      - "🇰🇿 Казахстан #22 [TLS]"
+      - "🇭🇰 Гонконг #23 [Reality]"
+      - "🇳🇱 Нидерланды #24 [Reality]"
+      - "🇳🇱 Нидерланды #25 [Reality]"
+      - "🇺🇸 США #26 [Reality]"
+      - "🇳🇴 Норвегия #27 [Reality]"
+      - "🇷🇺 Россия #28 [Reality]"
+      - "🇺🇸 США #29 [Reality]"
       - "🇳🇱 Нидерланды #30 [Reality]"
-      - "🇩🇪 Германия #31 [Reality]"
-      - "🇷🇺 Россия #32 [Reality]"
-      - "🇫🇮 Финляндия #33 [TLS]"
-      - "🇩🇪 Германия #34 [Reality]"
-      - "🇷🇺 Россия #35 [Reality]"
-      - "🇸🇪 Швеция #36 [Reality]"
-      - "🇸🇬 Сингапур #37 [Reality]"
-      - "🇸🇬 Сингапур #38 [Reality]"
-      - "🇺🇸 США #39 [Reality]"
-      - "🇳🇱 Нидерланды #40 [Reality]"
-      - "🇫🇮 Финляндия #41 [Reality]"
-      - "🇳🇱 Нидерланды #42 [Reality]"
-      - "🇰🇿 Казахстан #43 [TLS]"
-      - "🇺🇸 США #44 [Reality]"
-      - "🇺🇸 США #45 [Reality]"
-      - "🇯🇵 Япония #46 [Reality]"
-      - "🇯🇵 Япония #47 [Reality]"
-      - "🇳🇱 Нидерланды #48 [Reality]"
-      - "🇭🇰 Гонконг #49 [Reality]"
-      - "🇭🇰 Гонконг #50 [Reality]"
-      - "🇩🇪 Германия #51 [Reality]"
-      - "🇩🇪 Германия #52 [Reality]"
-      - "🇪🇪 Эстония #53 [Reality]"
-      - "🇫🇮 Финляндия #54 [Reality]"
-      - "🇩🇪 Германия #55 [Reality]"
-      - "🇳🇱 Нидерланды #56 [Reality]"
-      - "🇳🇱 Нидерланды #57 [Reality]"
-      - "🇩🇪 Германия #58 [Reality]"
-      - "🇳🇱 Нидерланды #59 [Reality]"
-      - "🇸🇪 Швеция #60 [Reality]"
-      - "🇩🇪 Германия #61 [Reality]"
-      - "🇵🇱 Польша #62 [Reality]"
+      - "🇦🇺 Австралия #31 [Reality]"
+      - "🇦🇺 Австралия #32 [Reality]"
+      - "🇳🇱 Нидерланды #33 [Reality]"
+      - "🇫🇮 Финляндия #34 [Reality]"
+      - "🇺🇸 США #35 [Reality]"
+      - "🇺🇸 США #36 [Reality]"
+      - "🇯🇵 Япония #37 [Reality]"
+      - "🇯🇵 Япония #38 [Reality]"
+      - "🇳🇱 Нидерланды #39 [Reality]"
+      - "🇩🇪 Германия #40 [Reality]"
+      - "🇩🇪 Германия #41 [Reality]"
+      - "🇧🇬 Болгария #42 [Reality]"
       - DIRECT
 
 rules:
